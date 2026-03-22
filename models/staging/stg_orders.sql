@@ -24,6 +24,7 @@ staged as (
         -- amounts
         cast(item_price as numeric)     as gross_revenue,
         cast(quantity as int64)         as units_sold,
+        cast(item_price as numeric) * cast (quantity as int64) as total_revenue,
 
         -- status
         lower(order_status)             as order_status,
