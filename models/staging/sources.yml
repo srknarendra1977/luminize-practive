@@ -1,0 +1,7 @@
+version: 2
+
+sources:
+  - name: luminize_raw
+    dataset: dbt_practice1
+    tables:
+      - name: orders
